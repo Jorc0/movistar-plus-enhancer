@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Movistar Plus+ Enhancer",
+  "version": "0.1.0",
+  "description": "Calidad máxima, salto de intro, siguiente capítulo en los créditos, atajos de teclado y ajustes recordados en ver.movistarplus.es.",
+  "homepage_url": "https://github.com/Jorc0/movistar-plus-enhancer",
+  "permissions": ["storage"],
+  "host_permissions": ["https://ver.movistarplus.es/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "movistar-plus-enhancer@jorc0",
+      "strict_min_version": "140.0",
+      "update_url": "https://jorc0.github.io/movistar-plus-enhancer/updates.json",
+      "data_collection_permissions": { "required": ["none"] }
+    },
+    "gecko_android": { "strict_min_version": "142.0" }
+  },
+  "action": {
+    "default_title": "Movistar Plus+ Enhancer",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://ver.movistarplus.es/*"],
+      "js": ["src/logica.js", "src/pagina.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://ver.movistarplus.es/*"],
+      "js": ["src/ajustes.js", "src/puente.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

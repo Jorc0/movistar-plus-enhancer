@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Movistar Plus+ Enhancer</h1>
+  <form id="ajustes">
+    <label><input type="checkbox" name="calidadMax"> Calidad máxima (quita el tope de 576p)</label>
+    <label><input type="checkbox" name="saltarIntro"> Saltar intro</label>
+    <label><input type="checkbox" name="siguienteEnCreditos"> Siguiente capítulo al empezar los créditos</label>
+    <label><input type="checkbox" name="atajos"> Atajos de teclado</label>
+    <label><input type="checkbox" name="recordar"> Recordar volumen, audio y subtítulos</label>
+  </form>
+  <table>
+    <tr><td><kbd>Espacio</kbd></td><td>Pausa / seguir</td></tr>
+    <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>−10 s / +10 s</td></tr>
+    <tr><td><kbd>F</kbd></td><td>Pantalla completa</td></tr>
+    <tr><td><kbd>M</kbd></td><td>Silencio</td></tr>
+    <tr><td><kbd>S</kbd></td><td>Subtítulos (va pasando por los idiomas)</td></tr>
+    <tr><td><kbd>A</kbd></td><td>Idioma del audio</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Cancelar el paso al siguiente capítulo</td></tr>
+  </table>
+  <p class="nota">Los cambios valen al momento en las pestañas abiertas de Movistar Plus+.</p>
+  <script src="../src/ajustes.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
