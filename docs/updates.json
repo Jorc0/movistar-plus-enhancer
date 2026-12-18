@@ -1,7 +1,13 @@
 {
   "addons": {
     "movistar-plus-enhancer@jorc0": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://github.com/Jorc0/movistar-plus-enhancer/releases/download/v0.1.0/movistar-plus-enhancer-0.1.0.xpi",
+          "update_hash": "sha256:ee146d4077a0f244c9bba74f5487784f0df949a05ef8d2e490986ba6deaec843"
+        }
+      ]
     }
   }
 }
